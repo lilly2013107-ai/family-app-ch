@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4efe7">
+<title>Familienzeit</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">f</span><div><b>Familienzeit</b><small>Gemeinsam planen</small></div></div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="home">⌂ <span>Übersicht</span></button>
+      <button class="nav-item" data-page="calendar">▦ <span>Familienkalender</span></button>
+      <button class="nav-item" data-page="requests">♡ <span>Betreuungsanfragen</span></button>
+      <button class="nav-item" data-page="availability">◷ <span>Verfügbarkeit</span></button>
+      <button class="nav-item" data-page="family">♧ <span>Familie</span></button>
+      <button class="nav-item" data-page="chat">▤ <span>Familienchat</span></button>
+    </nav>
+    <div class="sidebar-bottom"><button id="themeToggle" class="quiet-button">☼  Design wechseln</button><small>Private Familienplanung</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow" id="todayLabel">FAMILIENPLANER</span><h1 id="pageTitle">Guten Morgen!</h1></div><div class="top-actions"><span class="avatar">F</span></div></header>
+    <section id="content"></section>
+    <footer>Familienzeit <span>·</span> Ein gemeinsamer Überblick für eure Familie</footer>
+  </main>
+  <nav class="mobile-nav" id="mobileNav">
+    <button class="active" data-page="home">⌂<small>Start</small></button>
+    <button data-page="calendar">▦<small>Kalender</small></button>
+    <button data-page="requests">♡<small>Anfragen</small></button>
+    <button data-page="availability">◷<small>Zeit</small></button>
+    <button data-page="family">♧<small>Familie</small></button>
+  </nav>
+</div>
+<div class="modal-backdrop" id="modalBackdrop" hidden><div class="modal" role="dialog" aria-modal="true"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<script src="app.js"></script>
+</body></html>
